@@ -1,0 +1,12 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Dependencies
+/node_modules
+
+# Environment variables
+# This file contains sensitive information and should not be committed.
+.env
+
+# Logs
+logs
+*.log
